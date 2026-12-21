@@ -4307,10 +4307,25 @@
       "no": 51,
       "date": "15.12.2026",
       "at": "2026-12-16T15:22:14.749Z"
+    },
+    "https://www.tbmm.gov.tr/Gundem/GelenKagitDetay/ca9bce78-fd09-4a8d-a08a-01a27d8abb97": {
+      "no": 52,
+      "date": "16.12.2026",
+      "at": "2026-12-21T11:46:05.320Z"
+    },
+    "https://www.tbmm.gov.tr/Gundem/GelenKagitDetay/f6330331-ac23-4d16-b6f0-01a2842885d5": {
+      "no": 53,
+      "date": "17.12.2026",
+      "at": "2026-12-21T11:46:05.502Z"
+    },
+    "https://www.tbmm.gov.tr/Gundem/GelenKagitDetay/653f0bc6-82db-4395-b86f-01a287eda0b8": {
+      "no": 54,
+      "date": "18.12.2026",
+      "at": "2026-12-21T11:46:05.700Z"
     }
   },
   "gunluk": {
-    "tarih": "2026-12-20",
-    "sayi": 2
+    "tarih": "2026-12-21",
+    "sayi": 0
   }
 }
